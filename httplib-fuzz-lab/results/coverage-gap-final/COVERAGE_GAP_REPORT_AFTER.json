@@ -110,7 +110,7 @@
   },
   "chunked_decoder_fuzzer": {
    "lines": [
-    347,
+    354,
     10023
    ],
    "functions": [
@@ -118,11 +118,11 @@
     1040
    ],
    "branches": [
-    217,
+    227,
     2696
    ],
    "regions": [
-    316,
+    324,
     4256
    ]
   }
@@ -149,7 +149,7 @@
    "module": "Other / utilities",
    "start": 648,
    "end": 648,
-   "count": 6049714,
+   "count": 5998119,
    "hit_by": [
     "chunked_decoder_fuzzer",
     "client_fuzzer",
@@ -170,7 +170,7 @@
    "module": "Other / utilities",
    "start": 650,
    "end": 652,
-   "count": 5510712,
+   "count": 5515995,
    "hit_by": [
     "chunked_decoder_fuzzer",
     "client_fuzzer",
@@ -190,7 +190,7 @@
    "module": "Other / utilities",
    "start": 654,
    "end": 656,
-   "count": 5516955,
+   "count": 5522355,
    "hit_by": [
     "chunked_decoder_fuzzer",
     "client_fuzzer",
@@ -210,7 +210,7 @@
    "module": "Other / utilities",
    "start": 660,
    "end": 682,
-   "count": 1087434,
+   "count": 1087687,
    "hit_by": [
     "chunked_decoder_fuzzer",
     "client_fuzzer",
@@ -351,7 +351,7 @@
    "module": "Other / utilities",
    "start": 715,
    "end": 723,
-   "count": 26,
+   "count": 52,
    "hit_by": [
     "chunked_decoder_fuzzer"
    ],
@@ -560,7 +560,7 @@
    "module": "Other / utilities",
    "start": 1176,
    "end": 1176,
-   "count": 213075,
+   "count": 213127,
    "hit_by": [
     "chunked_decoder_fuzzer",
     "client_fuzzer",
@@ -726,7 +726,7 @@
    "module": "Other / utilities",
    "start": 1247,
    "end": 1249,
-   "count": 51214,
+   "count": 51227,
    "hit_by": [
     "chunked_decoder_fuzzer",
     "client_fuzzer",
@@ -744,7 +744,7 @@
    "module": "Other / utilities",
    "start": 1256,
    "end": 1256,
-   "count": 151087,
+   "count": 151113,
    "hit_by": [
     "chunked_decoder_fuzzer",
     "client_fuzzer",
@@ -782,7 +782,7 @@
    "module": "Other / utilities",
    "start": 1272,
    "end": 1272,
-   "count": 22568,
+   "count": 23607,
    "hit_by": [
     "chunked_decoder_fuzzer",
     "client_fuzzer",
@@ -854,7 +854,7 @@
    "module": "Other / utilities",
    "start": 1282,
    "end": 1282,
-   "count": 49825,
+   "count": 49851,
    "hit_by": [
     "chunked_decoder_fuzzer",
     "client_fuzzer",
@@ -1034,7 +1034,7 @@
    "module": "Other / utilities",
    "start": 1338,
    "end": 1342,
-   "count": 13863,
+   "count": 13876,
    "hit_by": [
     "chunked_decoder_fuzzer",
     "client_fuzzer",
@@ -1100,7 +1100,7 @@
    "module": "Other / utilities",
    "start": 1403,
    "end": 1408,
-   "count": 29712,
+   "count": 29725,
    "hit_by": [
     "chunked_decoder_fuzzer",
     "client_fuzzer",
@@ -1138,7 +1138,7 @@
    "module": "Other / utilities",
    "start": 1414,
    "end": 1416,
-   "count": 58576,
+   "count": 58602,
    "hit_by": [
     "chunked_decoder_fuzzer",
     "client_fuzzer",
@@ -1156,7 +1156,7 @@
    "module": "Other / utilities",
    "start": 1468,
    "end": 1468,
-   "count": 2966,
+   "count": 2643,
    "hit_by": [
     "chunked_decoder_fuzzer",
     "client_fuzzer",
@@ -1418,7 +1418,7 @@
    "module": "Other / utilities",
    "start": 1942,
    "end": 1942,
-   "count": 2966,
+   "count": 2643,
    "hit_by": [
     "chunked_decoder_fuzzer",
     "client_fuzzer",
@@ -1436,7 +1436,7 @@
    "module": "Other / utilities",
    "start": 1947,
    "end": 1951,
-   "count": 2966,
+   "count": 2643,
    "hit_by": [
     "chunked_decoder_fuzzer",
     "client_fuzzer",
@@ -1454,7 +1454,7 @@
    "module": "Other / utilities",
    "start": 2020,
    "end": 2020,
-   "count": 5804,
+   "count": 5818,
    "hit_by": [
     "chunked_decoder_fuzzer",
     "client_fuzzer",
@@ -1531,7 +1531,7 @@
    "module": "Other / utilities",
    "start": 2054,
    "end": 2057,
-   "count": 1294352,
+   "count": 1255115,
    "hit_by": [
     "chunked_decoder_fuzzer",
     "client_fuzzer"
@@ -2875,7 +2875,7 @@
    "module": "Other / utilities",
    "start": 5473,
    "end": 5485,
-   "count": 429500,
+   "count": 372505,
    "hit_by": [
     "chunked_decoder_fuzzer",
     "server_fuzzer",
@@ -3356,7 +3356,7 @@
    "module": "Other / utilities",
    "start": 6179,
    "end": 6179,
-   "count": 3146599,
+   "count": 3214620,
    "hit_by": [
     "chunked_decoder_fuzzer",
     "client_fuzzer",
@@ -3377,7 +3377,7 @@
    "module": "Header parser",
    "start": 6185,
    "end": 6228,
-   "count": 62073,
+   "count": 62056,
    "hit_by": [
     "chunked_decoder_fuzzer",
     "client_fuzzer",
@@ -3396,7 +3396,7 @@
    "module": "Chunked / trailers",
    "start": 6231,
    "end": 6323,
-   "count": 269,
+   "count": 282,
    "hit_by": [
     "chunked_decoder_fuzzer"
    ],
@@ -3426,7 +3426,7 @@
    "module": "Chunked / trailers",
    "start": 6308,
    "end": 6313,
-   "count": 1117,
+   "count": 1086,
    "hit_by": [
     "chunked_decoder_fuzzer"
    ],
@@ -3694,7 +3694,7 @@
    "module": "Other / utilities",
    "start": 6503,
    "end": 6504,
-   "count": 9156,
+   "count": 9920,
    "hit_by": [
     "chunked_decoder_fuzzer",
     "client_fuzzer",
@@ -3712,7 +3712,7 @@
    "module": "Other / utilities",
    "start": 6506,
    "end": 6512,
-   "count": 154896,
+   "count": 156532,
    "hit_by": [
     "chunked_decoder_fuzzer",
     "client_fuzzer",
@@ -3730,7 +3730,7 @@
    "module": "Other / utilities",
    "start": 6514,
    "end": 6520,
-   "count": 1560546,
+   "count": 1522944,
    "hit_by": [
     "chunked_decoder_fuzzer",
     "client_fuzzer",
@@ -3748,7 +3748,7 @@
    "module": "Other / utilities",
    "start": 6522,
    "end": 6525,
-   "count": 49987,
+   "count": 50401,
    "hit_by": [
     "chunked_decoder_fuzzer",
     "client_fuzzer",
@@ -3766,16 +3766,16 @@
    "module": "Other / utilities",
    "start": 6527,
    "end": 6605,
-   "count": 56638,
+   "count": 57371,
    "hit_by": [
     "chunked_decoder_fuzzer",
     "client_fuzzer",
     "server_fuzzer"
    ],
    "lines": 55,
-   "lines_hit": 55,
+   "lines_hit": 54,
    "branches": [
-    26,
+    25,
     26
    ]
   },
@@ -3784,7 +3784,7 @@
    "module": "Other / utilities",
    "start": 6607,
    "end": 6607,
-   "count": 1296406,
+   "count": 1257013,
    "hit_by": [
     "chunked_decoder_fuzzer",
     "client_fuzzer",
@@ -3802,7 +3802,7 @@
    "module": "Other / utilities",
    "start": 6609,
    "end": 6628,
-   "count": 1315212,
+   "count": 1275819,
    "hit_by": [
     "chunked_decoder_fuzzer",
     "client_fuzzer",
@@ -5068,7 +5068,7 @@
    "module": "Header parser",
    "start": 8471,
    "end": 8483,
-   "count": 1228,
+   "count": 1241,
    "hit_by": [
     "chunked_decoder_fuzzer",
     "client_fuzzer",
@@ -5277,14 +5277,14 @@
    "module": "Chunked / trailers",
    "start": 8782,
    "end": 8813,
-   "count": 433,
+   "count": 447,
    "hit_by": [
     "chunked_decoder_fuzzer"
    ],
    "lines": 26,
    "lines_hit": 24,
    "branches": [
-    11,
+    12,
     14
    ]
   },
@@ -7018,7 +7018,7 @@
    "module": "Header parser",
    "start": 10621,
    "end": 10625,
-   "count": 598252,
+   "count": 603652,
    "hit_by": [
     "chunked_decoder_fuzzer",
     "client_fuzzer",
@@ -7037,7 +7037,7 @@
    "module": "Header parser",
    "start": 10627,
    "end": 10633,
-   "count": 73041,
+   "count": 73024,
    "hit_by": [
     "chunked_decoder_fuzzer",
     "client_fuzzer",
@@ -7056,7 +7056,7 @@
    "module": "Header parser",
    "start": 10635,
    "end": 10635,
-   "count": 72391,
+   "count": 72374,
    "hit_by": [
     "chunked_decoder_fuzzer",
     "client_fuzzer",
@@ -7075,7 +7075,7 @@
    "module": "Header parser",
    "start": 10637,
    "end": 10637,
-   "count": 2260648,
+   "count": 2288931,
    "hit_by": [
     "chunked_decoder_fuzzer",
     "client_fuzzer",
@@ -7094,7 +7094,7 @@
    "module": "Header parser",
    "start": 10639,
    "end": 10639,
-   "count": 803557,
+   "count": 831982,
    "hit_by": [
     "chunked_decoder_fuzzer",
     "client_fuzzer",
@@ -7113,7 +7113,7 @@
    "module": "Header parser",
    "start": 10641,
    "end": 10641,
-   "count": 2260648,
+   "count": 2288931,
    "hit_by": [
     "chunked_decoder_fuzzer",
     "client_fuzzer",
@@ -7132,7 +7132,7 @@
    "module": "Header parser",
    "start": 10643,
    "end": 10666,
-   "count": 71289,
+   "count": 71243,
    "hit_by": [
     "chunked_decoder_fuzzer",
     "client_fuzzer",
@@ -7151,7 +7151,7 @@
    "module": "Header parser",
    "start": 10668,
    "end": 10668,
-   "count": 71289,
+   "count": 71243,
    "hit_by": [
     "chunked_decoder_fuzzer",
     "client_fuzzer",
@@ -11322,7 +11322,7 @@
    "module": "Chunked / trailers",
    "start": 16231,
    "end": 16231,
-   "count": 433,
+   "count": 447,
    "hit_by": [
     "chunked_decoder_fuzzer"
    ],
@@ -11338,14 +11338,14 @@
    "module": "Chunked / trailers",
    "start": 16235,
    "end": 16322,
-   "count": 1458,
+   "count": 1885,
    "hit_by": [
     "chunked_decoder_fuzzer"
    ],
    "lines": 57,
-   "lines_hit": 55,
+   "lines_hit": 57,
    "branches": [
-    46,
+    50,
     52
    ]
   },
@@ -11354,7 +11354,7 @@
    "module": "Chunked / trailers",
    "start": 16325,
    "end": 16329,
-   "count": 277,
+   "count": 284,
    "hit_by": [
     "chunked_decoder_fuzzer"
    ],
@@ -16027,6 +16027,13 @@
    "code": "return false;",
    "func": "detail::parse_header::<lambda>",
    "module": "Header parser"
+  },
+  {
+   "line": 6585,
+   "kind": "return false",
+   "code": "return false;",
+   "func": "detail::stream_line_reader::getline",
+   "module": "Other / utilities"
   },
   {
    "line": 6679,
