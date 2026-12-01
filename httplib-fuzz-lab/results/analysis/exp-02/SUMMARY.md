@@ -10,8 +10,8 @@ Edges = AFL++ `edges_found`; lines = llvm-cov line coverage of `httplib.h` from 
 
 | Arm | Runs | Final edges | Final lines (httplib.h) | Total execs (M) |
 |---|---|---|---|---|
-| A: hand-written | 3 | 622.0 (622–622) | 447.0 (447–447) | 14.7 (13.1–16.2) |
-| B: Claude Code | 3 | 708.0 (708–708) | 539.0 (539–539) | 28.1 (22.6–34.7) |
+| A: hand-written | 5 | 622.0 (622–622) | 447.0 (447–447) | 14.8 (13.1–16.2) |
+| B: Claude Code | 5 | 708.0 (708–708) | 539.0 (539–539) | 25.0 (15.9–34.7) |
 | Bminus | 3 | 708.0 (708–708) | 539.0 (539–539) | 23.7 (17.5–30.1) |
 | C: A+B (afl-cmin) | 3 | 708.0 (708–708) | 539.0 (539–539) | 21.1 (19.5–24.4) |
 
@@ -19,12 +19,12 @@ Edges = AFL++ `edges_found`; lines = llvm-cov line coverage of `httplib.h` from 
 
 | Comparison | Metric | A12 | Exact Mann-Whitney p (two-sided) |
 |---|---|---|---|
-| B vs A | edges | 1.00 | 0.100 |
-| B vs A | lines | 1.00 | 0.100 |
-| Bminus vs A | edges | 1.00 | 0.100 |
-| Bminus vs A | lines | 1.00 | 0.100 |
-| C vs A | edges | 1.00 | 0.100 |
-| C vs A | lines | 1.00 | 0.100 |
+| B vs A | edges | 1.00 | 0.008 |
+| B vs A | lines | 1.00 | 0.008 |
+| Bminus vs A | edges | 1.00 | 0.018 |
+| Bminus vs A | lines | 1.00 | 0.018 |
+| C vs A | edges | 1.00 | 0.018 |
+| C vs A | lines | 1.00 | 0.018 |
 | Bminus vs B | edges | 0.50 | 1.000 |
 | Bminus vs B | lines | 0.50 | 1.000 |
 | C vs B | edges | 0.50 | 1.000 |
@@ -32,12 +32,12 @@ Edges = AFL++ `edges_found`; lines = llvm-cov line coverage of `httplib.h` from 
 | C vs Bminus | edges | 0.50 | 1.000 |
 | C vs Bminus | lines | 0.50 | 1.000 |
 
-With 3 runs per arm, the smallest possible two-sided p-value is 0.100, so report A12 as the main effect size.
+With 5 runs per arm, the smallest possible two-sided p-value is 0.008, so report A12 as the main effect size.
 
 **Time to reach Arm A's final mean coverage** (622 edges):
 
-- A: hand-written: 11.8 min (reached in 3/3 runs)
-- B: Claude Code: 1.0 min (reached in 3/3 runs)
+- A: hand-written: 11.8 min (reached in 5/5 runs)
+- B: Claude Code: 1.0 min (reached in 5/5 runs)
 - Bminus: 1.0 min (reached in 3/3 runs)
 - C: A+B (afl-cmin): 1.0 min (reached in 3/3 runs)
 
@@ -54,8 +54,8 @@ Function-level differences: see [functions_diff_multipart_parser_fuzzer.md](func
 
 | Arm | Runs | Final edges | Final lines (httplib.h) | Total execs (M) |
 |---|---|---|---|---|
-| A: hand-written | 3 | 3114.3 (2913–3222) | 2614.0 (2521–2723) | 50.7 (35.3–63.6) |
-| B: Claude Code | 3 | 3529.3 (3526–3534) | 2860.3 (2859–2862) | 36.9 (17.5–51.5) |
+| A: hand-written | 5 | 3076.0 (2888–3222) | 2580.8 (2427–2723) | 46.3 (35.3–63.6) |
+| B: Claude Code | 5 | 3527.2 (3523–3534) | 2861.0 (2859–2865) | 32.9 (17.5–51.5) |
 | Bminus | 3 | 3485.7 (3470–3515) | 2814.3 (2773–2843) | 27.9 (20.0–42.2) |
 | C: A+B (afl-cmin) | 3 | 3523.0 (3516–3534) | 2861.3 (2854–2871) | 16.5 (15.4–17.8) |
 
@@ -63,30 +63,30 @@ Function-level differences: see [functions_diff_multipart_parser_fuzzer.md](func
 
 | Comparison | Metric | A12 | Exact Mann-Whitney p (two-sided) |
 |---|---|---|---|
-| B vs A | edges | 1.00 | 0.100 |
-| B vs A | lines | 1.00 | 0.100 |
-| Bminus vs A | edges | 1.00 | 0.100 |
-| Bminus vs A | lines | 1.00 | 0.100 |
-| C vs A | edges | 1.00 | 0.100 |
-| C vs A | lines | 1.00 | 0.100 |
-| Bminus vs B | edges | 0.00 | 0.100 |
-| Bminus vs B | lines | 0.00 | 0.100 |
-| C vs B | edges | 0.28 | 0.500 |
-| C vs B | lines | 0.39 | 0.800 |
+| B vs A | edges | 1.00 | 0.008 |
+| B vs A | lines | 1.00 | 0.008 |
+| Bminus vs A | edges | 1.00 | 0.036 |
+| Bminus vs A | lines | 1.00 | 0.036 |
+| C vs A | edges | 1.00 | 0.036 |
+| C vs A | lines | 1.00 | 0.036 |
+| Bminus vs B | edges | 0.00 | 0.036 |
+| Bminus vs B | lines | 0.00 | 0.036 |
+| C vs B | edges | 0.30 | 0.446 |
+| C vs B | lines | 0.40 | 0.786 |
 | C vs Bminus | edges | 1.00 | 0.100 |
 | C vs Bminus | lines | 1.00 | 0.100 |
 
-With 3 runs per arm, the smallest possible two-sided p-value is 0.100, so report A12 as the main effect size.
+With 5 runs per arm, the smallest possible two-sided p-value is 0.008, so report A12 as the main effect size.
 
-**Time to reach Arm A's final mean coverage** (3114 edges):
+**Time to reach Arm A's final mean coverage** (3076 edges):
 
-- A: hand-written: 103.9 min (reached in 2/3 runs)
-- B: Claude Code: 1.0 min (reached in 3/3 runs)
+- A: hand-written: 72.9 min (reached in 3/5 runs)
+- B: Claude Code: 1.0 min (reached in 5/5 runs)
 - Bminus: 1.6 min (reached in 3/3 runs)
 - C: A+B (afl-cmin): 1.0 min (reached in 3/3 runs)
 
 Function-level differences: see [functions_diff_server_fuzzer.md](functions_diff_server_fuzzer.md).
 
 - Functions in A never reached by B: 0
-- Functions in B never reached by A: 12
+- Functions in B never reached by A: 5
 
