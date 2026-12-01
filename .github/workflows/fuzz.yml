@@ -1,0 +1,51 @@
+# Short fuzzing smoke test on every pull request and push to main.
+# Each of the 7 harnesses is built with clang + libFuzzer + ASan + UBSan and
+# fuzzed for 60 s from its committed seeds. A crash fails the job.
+# The long AFL++ campaigns stay on the lab machine; this job only catches
+# regressions (a harness that stops compiling, or a new crash) early.
+name: fuzz-smoke
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: fuzz-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  fuzz:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        target:
+          - server_fuzzer
+          - client_fuzzer
+          - header_parser_fuzzer
+          - url_parser_fuzzer
+          - multipart_parser_fuzzer
+          - websocket_frame_fuzzer
+          - chunked_decoder_fuzzer
+    defaults:
+      run:
+        working-directory: httplib-fuzz-lab
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install clang 18 and sanitizer runtimes
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq clang-18 libclang-rt-18-dev zlib1g-dev
+
+      - name: Fetch cpp-httplib at the pinned commit
+        run: scripts/fetch.sh
+
+      - name: Build and fuzz ${{ matrix.target }} for 60 s
+        run: scripts/ci_fuzz.sh ${{ matrix.target }} 60
