@@ -2,9 +2,13 @@ target,arm,run,edges,lines,execs
 multipart_parser_fuzzer,A,1,622,447,14706606
 multipart_parser_fuzzer,A,2,622,447,16232152
 multipart_parser_fuzzer,A,3,622,447,13132970
+multipart_parser_fuzzer,A,4,622,447,15034021
+multipart_parser_fuzzer,A,5,622,447,15069009
 multipart_parser_fuzzer,B,1,708,539,34674516
 multipart_parser_fuzzer,B,2,708,539,22610459
 multipart_parser_fuzzer,B,3,708,539,27155633
+multipart_parser_fuzzer,B,4,708,539,24474995
+multipart_parser_fuzzer,B,5,708,539,15940177
 multipart_parser_fuzzer,Bminus,1,708,539,23474298
 multipart_parser_fuzzer,Bminus,2,708,539,17518024
 multipart_parser_fuzzer,Bminus,3,708,539,30082136
@@ -14,9 +18,13 @@ multipart_parser_fuzzer,C,3,708,539,19526466
 server_fuzzer,A,1,2913,2521,53050009
 server_fuzzer,A,2,3222,2723,63609926
 server_fuzzer,A,3,3208,2598,35315396
+server_fuzzer,A,4,3149,2635,36433123
+server_fuzzer,A,5,2888,2427,43086397
 server_fuzzer,B,1,3526,2860,17545783
 server_fuzzer,B,2,3528,2859,51471679
 server_fuzzer,B,3,3534,2862,41693585
+server_fuzzer,B,4,3525,2865,17757181
+server_fuzzer,B,5,3523,2859,35801656
 server_fuzzer,Bminus,1,3472,2773,42235613
 server_fuzzer,Bminus,2,3515,2843,21429739
 server_fuzzer,Bminus,3,3470,2827,20030208

@@ -1,0 +1,21 @@
+{
+ "label": "multipart_parser_fuzzer/B/run4",
+ "target": "multipart_parser_fuzzer",
+ "arm": "B",
+ "run": "4",
+ "seed": "1004",
+ "seeds": "/repo/httplib-fuzz-lab/corpora/multipart_parser_fuzzer/B",
+ "dict": "/repo/httplib-fuzz-lab/dicts/multipart_parser_fuzzer/B.dict",
+ "core": 2,
+ "seconds": 7200,
+ "cmd": "afl-fuzz -i /repo/httplib-fuzz-lab/corpora/multipart_parser_fuzzer/B -o /repo/httplib-fuzz-lab/results/campaigns/exp-02/multipart_parser_fuzzer/B/run4 -V 7200 -b 2 -s 1004 -x /repo/httplib-fuzz-lab/dicts/multipart_parser_fuzzer/B.dict -- /repo/httplib-fuzz-lab/out/afl/multipart_parser_fuzzer",
+ "started": "2026-11-19T10:57:58",
+ "seeds_sha256": "e1413d453ae13981",
+ "repo_commit": "08007a7",
+ "httplib_commit": "bd23a7b",
+ "cpu_governor": "performance",
+ "finished": true,
+ "returncode": 0,
+ "failure": "",
+ "ended": "2026-11-19T12:57:58"
+}
