@@ -26,6 +26,7 @@ SEEDS="$ROOT/corpora/$T/baseline"
 [[ -d "$SEEDS" ]] && compgen -G "$SEEDS/*" >/dev/null || SEEDS="$UP/corpus"
 DICT=()
 [[ "$T" == server_fuzzer || "$T" == client_fuzzer ]] && DICT=(-dict="$UP/server_fuzzer.dict")
+[[ -f "$ROOT/dicts/$T/baseline.dict" ]] && DICT=(-dict="$ROOT/dicts/$T/baseline.dict")
 
 echo "[ci] build $T <- ${SRC#$ROOT/}"
 "$CXX" -std=c++17 -g -O1 -fsanitize=fuzzer,address,undefined \

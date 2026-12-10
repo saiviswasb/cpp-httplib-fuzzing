@@ -1,0 +1,13 @@
+target,arm,run,edges,lines,execs
+server_fuzzer,A,1,2914,2496,40249780
+server_fuzzer,A,2,3244,2800,36998318
+server_fuzzer,A,3,3264,2759,62350953
+server_fuzzer,A_Bdict,1,3468,2777,28966451
+server_fuzzer,A_Bdict,2,3522,2858,46113953
+server_fuzzer,A_Bdict,3,3052,2548,49016666
+server_fuzzer,B,1,3527,2860,35612076
+server_fuzzer,B,2,3521,2859,23261573
+server_fuzzer,B,3,3481,2859,26310840
+server_fuzzer,B_Adict,1,3493,2850,11234392
+server_fuzzer,B_Adict,2,3498,2848,19144624
+server_fuzzer,B_Adict,3,3506,2856,28366767

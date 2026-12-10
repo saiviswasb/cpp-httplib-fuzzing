@@ -38,8 +38,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 HEADER = ROOT / "third_party/cpp-httplib/httplib.h"
-COLORS = {"A": "#1f77b4", "B": "#d62728", "C": "#2ca02c"}
-LABELS = {"A": "A: hand-written", "B": "B: Claude Code", "C": "C: A+B (afl-cmin)"}
+COLORS = {"A": "#1f77b4", "B": "#d62728", "C": "#2ca02c", "A_Bdict": "#17becf", "B_Adict": "#ff7f0e"}
+LABELS = {"A": "A: hand-written", "B": "B: Claude Code", "C": "C: A+B (afl-cmin)", "A_Bdict": "A seeds + B dict", "B_Adict": "B seeds + A dict"}
 
 
 def tool(name: str) -> str:

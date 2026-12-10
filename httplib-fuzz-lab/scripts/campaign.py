@@ -45,7 +45,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 ALL_TARGETS = ["server_fuzzer", "client_fuzzer", "header_parser_fuzzer",
                "url_parser_fuzzer", "multipart_parser_fuzzer",
-               "websocket_frame_fuzzer", "chunked_decoder_fuzzer"]
+               "websocket_frame_fuzzer", "chunked_decoder_fuzzer",
+               "range_header_fuzzer"]
 UPSTREAM = ROOT / "third_party/cpp-httplib/test/fuzzing"
 UPSTREAM_DICT_TARGETS = {"server_fuzzer", "client_fuzzer"}
 # Only upstream's own targets may fall back to upstream's (HTTP) corpus.

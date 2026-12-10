@@ -1,0 +1,20 @@
+{
+ "label": "server_fuzzer/B/run1",
+ "target": "server_fuzzer",
+ "arm": "B",
+ "run": "1",
+ "seed": "1001",
+ "seeds": "/work/corpora/server_fuzzer/B",
+ "dict": "/work/dicts/server_fuzzer/B.dict",
+ "core": 1,
+ "seconds": 7200,
+ "cmd": "afl-fuzz -i /work/corpora/server_fuzzer/B -o /work/results/campaigns/exp-01/server_fuzzer/B/run1 -V 7200 -b 1 -s 1001 -x /work/dicts/server_fuzzer/B.dict -- /work/out/afl/server_fuzzer",
+ "started": "2026-11-13T14:39:18",
+ "seeds_sha256": "f94e164218324b7c",
+ "repo_commit": "?",
+ "httplib_commit": "bd23a7b",
+ "cpu_governor": "performance",
+ "finished": true,
+ "returncode": 0,
+ "ended": "2026-11-13T15:04:00"
+}
