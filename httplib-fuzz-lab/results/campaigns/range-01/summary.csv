@@ -1,0 +1,2 @@
+target,arm,run,run_time,execs_done,execs_per_sec,corpus_count,corpus_found,edges_found,total_edges,bitmap_cvg,saved_crashes,saved_hangs,stability
+range_header_fuzzer,baseline,1,3600,36883692,10245.24,345,330,367,1484,24.73%,0,0,100.00%
