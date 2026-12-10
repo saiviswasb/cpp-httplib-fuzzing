@@ -1,0 +1,20 @@
+{
+ "label": "websocket_frame_fuzzer/baseline/run1",
+ "target": "websocket_frame_fuzzer",
+ "arm": "baseline",
+ "run": "1",
+ "seed": "1001",
+ "seeds": "/work/corpora/websocket_frame_fuzzer/baseline",
+ "dict": "None",
+ "core": 1,
+ "seconds": 14400,
+ "cmd": "afl-fuzz -i /work/corpora/websocket_frame_fuzzer/baseline -o /work/results/campaigns/baseline-01/websocket_frame_fuzzer/baseline/run1 -V 14400 -b 1 -s 1001 -- /work/out/afl/websocket_frame_fuzzer",
+ "started": "2026-11-12T13:10:06",
+ "seeds_sha256": "bd5e0eb6f05ecf95",
+ "repo_commit": "?",
+ "httplib_commit": "bd23a7b",
+ "cpu_governor": "performance",
+ "finished": true,
+ "returncode": 0,
+ "ended": "2026-11-12T17:10:08"
+}
